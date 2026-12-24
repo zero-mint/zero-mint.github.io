@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">물류추적관리시스템 Ver.2</text>
+<g><rect x="80.0" y="205.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="272" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">QR 스캔</text>
+<text x="230" y="320" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">한국 · 미국 지사</text>
+</g>
+<g><rect x="80.0" y="415.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="482" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">검사 · 부적합품</text>
+<text x="230" y="530" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">사진/영상 · 불량 유형</text>
+</g>
+<g opacity="0.85"><rect x="80.0" y="625.0" width="300" height="150" rx="22" fill="#0b1b33" stroke="#5cc8b2" stroke-width="3" stroke-dasharray="12 9"/>
+<text x="230" y="692" text-anchor="middle" font-size="38" font-weight="700" fill="#5cc8b2">AI 스마트 글라스</text>
+<text x="230" y="740" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">추가 예정</text>
+</g>
+<g><rect x="480.0" y="325.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="630" y="392" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">기기 임시 저장</text>
+<text x="630" y="440" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">IndexedDB · 오프라인</text>
+</g>
+<g><rect x="860.0" y="325.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="392" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">서버</text>
+<text x="1010" y="440" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">Node.js · MariaDB</text>
+</g>
+<g><rect x="860.0" y="565.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="632" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">AWS S3</text>
+<text x="1010" y="680" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">ffmpeg 압축 · WebP</text>
+</g>
+<g><rect x="1230.0" y="325.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="392" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">관리 · 이력</text>
+<text x="1380" y="440" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">관리번호 자동 부여</text>
+</g>
+<g><rect x="1230.0" y="565.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="632" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">식별표 · 인쇄</text>
+<text x="1380" y="680" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">엑셀 자동 생성</text>
+</g>
+<line x1="230.0" y1="365.0" x2="230.0" y2="395.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="230.0" y1="615.0" x2="230.0" y2="585.0" stroke="#5cc8b2" stroke-width="4" stroke-dasharray="12 9" marker-end="url(#ah)"/>
+<line x1="387.4" y1="483.3" x2="465.1" y2="413.4" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="790.0" y1="400.0" x2="840.0" y2="400.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="815.0" y="382.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">등록</text>
+<line x1="1010.0" y1="485.0" x2="1010.0" y2="545.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1028.0" y="524.0" font-size="24" font-weight="700" fill="#5cc8b2">파일</text>
+<line x1="1170.0" y1="400.0" x2="1210.0" y2="400.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1380.0" y1="485.0" x2="1380.0" y2="545.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">한국 · 미국 지사별 검사 규칙 / 네트워크가 불안정해도 기기에 먼저 저장 후 일괄 등록</text>
+</svg>

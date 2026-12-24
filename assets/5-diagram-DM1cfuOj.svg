@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">괴산콜버스 플랫폼</text>
+<g><rect x="80.0" y="225.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="292" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">콜버튼</text>
+<text x="230" y="340" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">C타입 하드웨어</text>
+</g>
+<g><rect x="480.0" y="225.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="630" y="292" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">정류장 태블릿</text>
+<text x="630" y="340" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">정류장 버전 앱</text>
+</g>
+<g><rect x="860.0" y="225.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="292" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">구르미 화상회의</text>
+<text x="1010" y="340" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">화상회의 API</text>
+</g>
+<g><rect x="1230.0" y="225.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="1380" y="292" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">관제실 웹</text>
+<text x="1380" y="340" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">같은 방에 동시 접속</text>
+</g>
+<g><rect x="80.0" y="535.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="602" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">사용자 앱</text>
+<text x="230" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">스마트폰 배차 신청</text>
+</g>
+<g><rect x="480.0" y="535.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="630" y="602" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">Nginx</text>
+<text x="630" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">로드밸런서</text>
+</g>
+<rect x="874.0" y="551.0" width="272" height="150" rx="22" fill="#12284a" stroke="#5cc8b2" stroke-width="2" opacity="0.55"/>
+<g><rect x="860.0" y="535.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="602" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">서버 × 2</text>
+<text x="1010" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">Socket.io · Redis</text>
+</g>
+<g><rect x="1230.0" y="535.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="602" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">기사 앱</text>
+<text x="1380" y="650" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">버스 · 배차 수락</text>
+</g>
+<line x1="390.0" y1="300.0" x2="460.0" y2="300.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="282.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">누름</text>
+<line x1="790.0" y1="300.0" x2="840.0" y2="300.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="815.0" y="282.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">연결</text>
+<line x1="1180.0" y1="300.0" x2="1210.0" y2="300.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)" marker-start="url(#ahs)"/>
+<text x="1195.0" y="282.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">통화</text>
+<line x1="1250" y1="385" x2="790" y2="535" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="946.0" y="438.0" width="148" height="40" rx="20" fill="#0b1b33" stroke="#5cc8b2" stroke-width="1.5"/>
+<text x="1020.0" y="468.0" text-anchor="middle" font-size="23" font-weight="700" fill="#5cc8b2">배차 요청</text>
+<line x1="390.0" y1="610.0" x2="460.0" y2="610.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="592.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">신청</text>
+<line x1="790.0" y1="610.0" x2="840.0" y2="610.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="815.0" y="592.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">분산</text>
+<line x1="1180.0" y1="610.0" x2="1210.0" y2="610.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)" marker-start="url(#ahs)"/>
+<text x="1195.0" y="592.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">배차</text>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">Nginx가 요청을 서버 2대로 나눠 보내고, 정류장 호출은 관제실이 화상 통화로 목적지를 확인한 뒤 배차합니다.</text>
+</svg>

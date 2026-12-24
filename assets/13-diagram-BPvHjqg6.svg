@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">제조 공정 실시간 데이터 모니터링</text>
+<g><rect x="80.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">생산 설비 PLC</text>
+<text x="230" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">LVDT · 레이저 용접</text>
+</g>
+<g><rect x="480.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="630" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">C# 수집기</text>
+<text x="630" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">현장 PC</text>
+</g>
+<g><rect x="860.0" y="285.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="1010" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">Node.js 백엔드</text>
+<text x="1010" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">수신 · 평탄화</text>
+</g>
+<g><rect x="1230.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">ClickHouse</text>
+<text x="1380" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">대용량 공정 데이터</text>
+</g>
+<g><rect x="860.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">바코드로 모델 분류</text>
+<text x="1010" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">ANODE · CATHODE</text>
+</g>
+<g><rect x="1230.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">모니터링 화면</text>
+<text x="1380" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">React 대시보드</text>
+</g>
+<line x1="390.0" y1="360.0" x2="460.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">계측</text>
+<line x1="790.0" y1="360.0" x2="840.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="815.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">JSON</text>
+<line x1="1170.0" y1="360.0" x2="1210.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1190.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">적재</text>
+<line x1="1010.0" y1="445.0" x2="1010.0" y2="525.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1380.0" y1="445.0" x2="1380.0" y2="525.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1398.0" y="494.0" font-size="24" font-weight="700" fill="#5cc8b2">조회</text>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">공장 폐쇄망 환경 · 배열 형태의 원시 데이터를 평탄화해 대용량 DB에 적재합니다.</text>
+</svg>

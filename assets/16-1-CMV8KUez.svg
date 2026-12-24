@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">헬프존 · 라이프온</text>
+<g><rect x="80.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">버튼 디바이스</text>
+<text x="230" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">D15N (B5)</text>
+</g>
+<g><rect x="80.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">움직임 센서</text>
+<text x="230" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">S1</text>
+</g>
+<g><rect x="480.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="630" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">G3 게이트웨이</text>
+<text x="630" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">고정 설치</text>
+</g>
+<g><rect x="480.0" y="545.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="630" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">스마트폰 앱</text>
+<text x="630" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">게이트웨이 대행</text>
+</g>
+<g><rect x="860.0" y="415.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="482" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">서버</text>
+<text x="1010" y="530" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">호출 · 안부 이벤트</text>
+</g>
+<g><rect x="1230.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">실시간 호출</text>
+<text x="1380" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">담당자 · 보호자 앱</text>
+</g>
+<g><rect x="1230.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">카카오 알림톡</text>
+<text x="1380" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">보호자 · 담당자</text>
+</g>
+<line x1="390.0" y1="360.0" x2="460.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">BLE</text>
+<line x1="390.0" y1="620.0" x2="460.0" y2="620.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="602.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">BLE</text>
+<line x1="785.2" y1="368.5" x2="849.5" y2="473.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="785.2" y1="611.5" x2="849.5" y2="507.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1164.7" y1="481.2" x2="1220.5" y2="377.6" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1164.7" y1="498.8" x2="1220.5" y2="602.4" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">게이트웨이가 없는 공간에서는 스마트폰이 BLE 신호를 받아 서버로 중계합니다.</text>
+</svg>

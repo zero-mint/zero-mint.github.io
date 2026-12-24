@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">RFID 물품관리시스템 Ver.2</text>
+<g><rect x="80.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">조달청 데이터</text>
+<text x="230" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">공공 API 스케줄 수집</text>
+</g>
+<g><rect x="80.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">엑셀 업로드</text>
+<text x="230" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">양식 2종 자동 판별</text>
+</g>
+<g><rect x="480.0" y="415.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="630" y="482" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">서버</text>
+<text x="630" y="530" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">기관별 조회 권한</text>
+</g>
+<g><rect x="860.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">현장 모바일 앱</text>
+<text x="1010" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">부착/조사 · 사진</text>
+</g>
+<g><rect x="860.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">관리자 웹</text>
+<text x="1010" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">물품 현황 · 기관 관리</text>
+</g>
+<g><rect x="1230.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">결과보고서</text>
+<text x="1380" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">엑셀 자동 생성</text>
+</g>
+<g><rect x="1230.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">초과 물품</text>
+<text x="1380" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">현장 즉시 등록</text>
+</g>
+<line x1="386.1" y1="367.9" x2="467.8" y2="474.1" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="386.1" y1="612.1" x2="467.8" y2="505.9" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="790.5" y1="473.0" x2="849.5" y2="377.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)" marker-start="url(#ahs)"/>
+<line x1="785.2" y1="498.5" x2="849.5" y2="603.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1170.0" y1="620.0" x2="1210.0" y2="620.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="1170.0" y1="360.0" x2="1210.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">현장 처리 결과가 서버로 모여 결과보고서까지 자동으로 이어집니다.</text>
+</svg>

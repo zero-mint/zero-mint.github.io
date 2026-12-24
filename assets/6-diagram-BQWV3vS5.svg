@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <marker id="ahs" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5cc8b2"/></marker>
+  <radialGradient id="glow" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#5cc8b2" stop-opacity="0.10"/><stop offset="1" stop-color="#5cc8b2" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="#0b1b33"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="70" y="88" font-size="24" font-weight="700" letter-spacing="5" fill="#5cc8b2">SYSTEM FLOW</text>
+<text x="70" y="148" font-size="50" font-weight="800" fill="#e8eef6">국가대표선수촌 선수관리</text>
+<g><rect x="80.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="230" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">선수 정보 서버</text>
+<text x="230" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">선수 데이터 API</text>
+</g>
+<g><rect x="480.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="630" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">스케줄러</text>
+<text x="630" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">Cron 주기 수집</text>
+</g>
+<g><rect x="860.0" y="285.0" width="300" height="150" rx="22" fill="#183360" stroke="#5cc8b2" stroke-width="3"/>
+<text x="1010" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">서버 DB</text>
+<text x="1010" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">MariaDB · Redis</text>
+</g>
+<g><rect x="1230.0" y="285.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="352" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">통계 · 조건 판정</text>
+<text x="1380" y="400" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">훈련 여부 등</text>
+</g>
+<g><rect x="860.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1010" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">야간 배치</text>
+<text x="1010" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">대량 일정 · 정산 처리</text>
+</g>
+<g><rect x="1230.0" y="545.0" width="300" height="150" rx="22" fill="#12284a" stroke="rgba(148,180,220,0.28)" stroke-width="2"/>
+<text x="1380" y="612" text-anchor="middle" font-size="38" font-weight="700" fill="#e8eef6">관리 화면</text>
+<text x="1380" y="660" text-anchor="middle" font-size="25" font-weight="500" fill="#a9bbd1">React</text>
+</g>
+<line x1="390.0" y1="360.0" x2="460.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="425.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">API</text>
+<line x1="790.0" y1="360.0" x2="840.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="815.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">저장</text>
+<line x1="1170.0" y1="360.0" x2="1210.0" y2="360.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="1190.0" y="342.0" text-anchor="middle" font-size="24" font-weight="700" fill="#5cc8b2">집계</text>
+<line x1="1010.0" y1="455.0" x2="1010.0" y2="525.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)" marker-start="url(#ahs)"/>
+<line x1="1380.0" y1="445.0" x2="1380.0" y2="525.0" stroke="#5cc8b2" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="850" font-size="26" font-weight="500" fill="#a9bbd1">외부 접근이 차단된 내부망 전용 · 대량 처리는 사용량이 적은 야간에 몰아서 실행합니다.</text>
+</svg>
